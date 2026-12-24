@@ -163,7 +163,6 @@ Below are some common RPC commands for dcrd and dcrwallet. For a full list of su
     `redeemmultisigouts`      | `"fromscraddress"` (`"toaddress"` `number`)
     `renameaccount`           | `"oldaccount"` `"newaccount"`
     `rescanwallet`            | (`beginheight=0`)
-    `revoketickets`           |
     `sendfrom`                | `"fromaccount"` `"toaddress"` `amount` (`minconf=1` `"comment"` `"commentto"`)
     `sendfromtreasury`        | `"key"` `amounts`
     `sendmany`                | `"fromaccount"` `{"address":amount,...}` (`minconf=1` `"comment"`)

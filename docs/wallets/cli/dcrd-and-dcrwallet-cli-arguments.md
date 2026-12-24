@@ -164,7 +164,7 @@ dcrd --logdir=/my/custom/log/directory
             `--pass=`                                  | The private wallet passphrase
             `--promptpublicpass`                       | The public wallet password is prompted for at start up
             `--enableticketbuyer`                      | Enable the automatic ticket buyer
-            `--enablevoting`                           | Enable creation of votes and revocations for owned tickets
+            `--enablevoting`                           | Automatically vote when owned tickets are called to vote
             `--purchaseaccount=`                       | Name of the account to buy tickets from (default: default)
             `--gaplimit=`                              | The size of gaps between used addresses. Used for address scanning and when generating addresses with the wrap option. (default: 20)
             `--watchlast=`                             | Limit watched previous addresses of each HD account branch

@@ -79,7 +79,7 @@ A ticket on mainnet (testnet uses different parameters) will go through a few st
 
 1. A ticket may miss its call to vote if the voting wallet does not respond or two valid blocks are found within close proximity of each other. If this happens, you receive a refund on the original **Ticket Price**.
 
-1. After a ticket has voted, missed, or expired, the funds (ticket price and reward if applicable, minus the fee) will enter immature status for another 256 blocks, after which they are released. If a ticket is missed or expired, a ticket revocation transaction is submitted by the wallet which then frees up the locked ticket outputs. **NOTE:** Revocations can only be submitted for a corresponding missed ticket. You cannot revoke a ticket until it is missed.
+1. After a ticket has voted, missed, or expired, the funds (ticket price and reward if applicable, minus the fee) will enter immature status for another 256 blocks, after which they are released. Missed and expired tickets are revoked automatically: the block in which a ticket is missed or expires must also include its revocation, which frees up the locked ticket outputs. **NOTE:** Revocations are only submitted for a corresponding missed ticket. A ticket cannot be revoked until it is missed.
 
 ---
 

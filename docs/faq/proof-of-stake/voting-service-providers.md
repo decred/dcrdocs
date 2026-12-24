@@ -38,11 +38,12 @@ It is certainly possible, but one of the things that all VSPs should support is 
 
 The current VSP design is such that the VSP can NOT steal the funds. You are only sharing the ability to vote on tickets, and not the ability to spend any of your funds. The ticket purchase contains a consensus-enforced commitment for the final subsidy address, so there is simply no way for the VSP to steal the funds.
 
-The worst that would happen if a VSP owner disappears is the votes will be missed which results in the ticket being revoked, which in turn causes the original coins to go back to the original coin owner (minus the initial transaction fee). However, it is possible for the ticket owner to run their own wallet in order to vote should the VSP owner disappear.
+The worst that would happen if a VSP owner disappears is the votes will be missed. Each missed ticket is [revoked automatically](../../proof-of-stake/overview.md#ticket-lifecycle), which in turn causes the original coins to go back to the original coin owner (minus the initial transaction fee). However, it is possible for the ticket owner to run their own wallet in order to vote should the VSP owner disappear.
 
 ---
 
 #### 6. What happens if my Voting Service Provider (VSP) goes down?
 
 In the unlikely scenario your VSP goes down permanently, you can still vote your
-own tickets, as well as revoke any missed or expired tickets.
+own tickets. Any missed or expired tickets are
+[revoked automatically](../../proof-of-stake/overview.md#ticket-lifecycle).

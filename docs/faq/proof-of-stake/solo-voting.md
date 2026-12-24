@@ -12,8 +12,10 @@ No - neither purchasing PoS tickets nor voting require any hash power.
 
 If your wallet is offline or locked when your tickets are selected, you lose out
 on the rewards and your ticket is removed from the pool.
-You can then revoke the ticket to reclaim the funds which were locked when it
-was purchased.
+The missed ticket is then
+[revoked automatically](../../proof-of-stake/overview.md#ticket-lifecycle),
+and the funds which were locked when it was purchased become spendable again
+after 256 blocks. You don't need to do anything.
 
 ---
 

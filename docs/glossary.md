@@ -195,7 +195,7 @@ techniques.
 
 #### Expired ticket
 
-Tickets that reached the end of their window without being called to vote - these can be revoked, but do not grant a reward.
+Tickets that reached the end of their window without being called to vote - these are revoked automatically, and do not grant a reward.
 
 ## F
 

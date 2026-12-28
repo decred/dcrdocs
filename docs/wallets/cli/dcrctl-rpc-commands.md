@@ -158,7 +158,7 @@ Below are some common RPC commands for dcrd and dcrwallet. For a full list of su
     `mixaccount`              |
     `mixoutput`               | `"outpoint"`
     `processunmanagedticket`  | (`"tickethash"`)
-    `purchaseticket`          | `"fromaccount"` `spendlimit` (`minconf=1` `"ticketaddress"` `numtickets=1` `"pooladdress"` `poolfees` `expiry` `"comment"` `dontsigntx`)
+    `purchaseticket`          | `"fromaccount"` (`minconf=1` `numtickets=1` `expiry` `"comment"` `dontsigntx`)
     `redeemmultisigout`       | `"hash"` `index` `tree` (`"address"`)
     `redeemmultisigouts`      | `"fromscraddress"` (`"toaddress"` `number`)
     `renameaccount`           | `"oldaccount"` `"newaccount"`

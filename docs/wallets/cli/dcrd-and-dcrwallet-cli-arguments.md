@@ -172,9 +172,6 @@ dcrd --logdir=/my/custom/log/directory
             `--txfee=`                                 | Sets the transaction fee in DCR/kB that this wallet will pay to miners (default: 0.0001)
             `--accountgaplimit=`                       | Number of accounts that can be created in a row without using any of them (default: 10)
             `--disablecointypeupgrades`                | Never upgrade from legacy to SLIP0044 coin type keys
-            `--pooladdress=`                           | **DEPRECATED: This field was for legacy Stakepools, which have been replaced by Voting Service Providers (VSPs).** The ticket pool address where ticket fees will go to
-            `--poolfees=`                              | **DEPRECATED: This field was for legacy Stakepools, which have been replaced by Voting Service Providers (VSPs).** The per-ticket fee mandated by the ticket pool as a percent (e.g. 1.00 for 1.00% fee)
-            `--stakepoolcoldextkey=`                   | **DEPRECATED: This field was for legacy Stakepools, which have been replaced by Voting Service Providers (VSPs).** Enables the wallet as a stake pool with an extended key in the format of "xpub...:index" to derive cold wallet addresses to send fees to
 
     RPC Client                                         | Description
     ---------------------------------------------------|-------------
@@ -225,8 +222,6 @@ dcrd --logdir=/my/custom/log/directory
 
     Mixing (CSPP)                                      | Description
     ---------------------------------------------------|-------------
-            `--csppserver=`                            | Network address of CoinShuffle++ server
-            `--csppserver.ca=`                         | CoinShuffle++ Certificate Authority
             `--mixedaccount=`                          | Account/branch used to derive CoinShuffle++ mixed outputs and voting rewards
             `--ticketsplitaccount=`                    | Account to derive fresh addresses from for mixed ticket splits; uses mixedaccount if unset
             `--changeaccount=`                         | Account used to derive unmixed CoinJoin outputs in CoinShuffle++ protocol
@@ -236,7 +231,6 @@ dcrd --logdir=/my/custom/log/directory
     Auto Ticketbuyer                                   | Description
     ---------------------------------------------------|-------------
             `--ticketbuyer.balancetomaintainabsolute=` | Amount of funds to keep in wallet when stake mining (default: 0 DCR)
-            `--ticketbuyer.votingaddress=`             | Purchase tickets with voting rights assigned to this address
             `--ticketbuyer.limit=`                     | Buy no more than specified number of tickets per block (0 disables limit)
             `--ticketbuyer.votingaccount=`             | Account used to derive addresses specifying voting rights
 

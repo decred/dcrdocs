@@ -80,24 +80,28 @@ Both manual and automatic ticket purchasing require your wallet to be
     To find the current ticket price, issue the `dcrctl --wallet getstakeinfo`
     command and look for the `difficulty` value.
     This is the price of each ticket in the current price window.
-    You will want to adjust your `spendlimit` argument in the `purchaseticket`
-    command to be greater than this `difficulty` value when purchasing tickets
-    manually.
+    Tickets are bought at this price, so make sure the purchasing account has
+    enough spendable funds to cover it plus fees.
 
 ### Manual Ticket Purchase
 
 The purchaseticket RPC command will attempt to purchase a ticket immediately
-using available funds. There are two required parameters:
+using available funds. There is one required parameter:
 
 1. `fromaccount` - String: The account from which to purchase tickets (e.g. "default").
-1. `spendlimit`  - Number: Limit on the amount to spend on ticket (e.g. 50).
 
-More advanced parameters can be listed with the command `dcrctl --wallet help purchaseticket`.
-If the purchaseticket command is successful it will output the hash of the
-purchased ticket.
+The most commonly used optional parameters are:
+
+1. `minconf`    - Number: Minimum number of confirmations required for the funds being spent (default 1).
+1. `numtickets` - Number: The number of tickets to purchase (default 1).
+
+All parameters can be listed with the command `dcrctl --wallet help purchaseticket`.
+If the purchaseticket command is successful it will output the hash of each
+purchased ticket. Fewer tickets than requested may be purchased if the account
+does not have enough funds.
 
 ```sh
-$ dcrctl --testnet --wallet purchaseticket default 100
+$ dcrctl --testnet --wallet purchaseticket default
 [
   "69b855e0d318dc5a21ff0f2717ad149b324027a1e46ecd28d0a18ea1ca249f5b"
 ]
